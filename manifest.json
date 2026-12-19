@@ -1,0 +1,37 @@
+{
+  "slug": "excel-csv-dedupe-merger",
+  "product_name": "Zanpath Excel & CSV Deduplicator & Merger",
+  "product_name_zh": "Zanpath Excel & CSV 批量去重合并器",
+  "category": "Spreadsheets / E-Commerce",
+  "version": "1.1.0",
+  "exe_name": "ZanpathCsvMerger.exe",
+  "exe_size_bytes": 11249467,
+  "exe_size_mb": 10.73,
+  "exe_sha256": "DBB637E6FBD82A3DE812D8C1CF076E6927B3339A04641E448C972DA74A872A3C",
+  "r2_download_url": "https://dl.zanpath.com/tools/excel-csv-dedupe-merger/ZanpathCsvMerger.exe",
+  "pricing": {
+    "one_time_usd": 24.9,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "csv-merger",
+    "excel-deduplicator",
+    "xlsx-cleaner",
+    "ecommerce-ops",
+    "offline-spreadsheet",
+    "windows-portable"
+  ]
+}
