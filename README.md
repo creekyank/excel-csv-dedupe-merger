@@ -6,8 +6,8 @@ Merge multiple messy .xlsx, .csv, and .tsv spreadsheets offline, deduplicate by 
 
 ## Direct Portable Download
 
-- **Download**: [ZanpathCsvMerger.exe (10.73 MB)](https://dl.zanpath.com/tools/excel-csv-dedupe-merger/ZanpathCsvMerger.exe)
-- **SHA256**: `DBB637E6FBD82A3DE812D8C1CF076E6927B3339A04641E448C972DA74A872A3C`
+- **Download**: [ZanpathCsvMerger.exe (10.87 MB)](https://dl.zanpath.com/tools/excel-csv-dedupe-merger/ZanpathCsvMerger.exe)
+- **SHA256**: `6D52B3E706569C3B02E31631F44BB7F2C744E32E0D4E0347D722748F692075DC`
 - **Trial & License**: 3 full-featured free runs; unlock unlimited runs in-place ($24.90 one-time or $9.90/mo).
 - **Languages**: 9 international languages (`EN / ES / PT / FR / DE / IT / ID / JA / KO`).
 - **Portal**: https://tools.zanpath.com/
